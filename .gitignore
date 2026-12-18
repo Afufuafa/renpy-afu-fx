@@ -1,0 +1,18 @@
+# Python / Ren'Py 运行产物
+__pycache__/
+*.pyc
+*.rpyc
+*.rpymc
+.DS_Store
+Thumbs.db
+
+# Ren'Py 本地状态
+game/saves/
+game/cache/
+log.txt
+errors.txt
+traceback.txt
+button_prompt.txt
+
+# 打包输出
+dist/
