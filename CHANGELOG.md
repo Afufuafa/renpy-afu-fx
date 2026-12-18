@@ -32,7 +32,8 @@
 
 ### 工程与命名
 
-- 仓库名 `renpy-afu-fx`，插件目录 `game/addons/afu-fx/`；库本体只含 `.rpy` 与 `renpy_blend_modes/`。
+- 仓库名 `renpy-afu-fx`（<https://github.com/Afufuafa/renpy-afu-fx>），插件目录 `game/addons/afu-fx/`；
+  库本体只含 `.rpy` 与 `renpy_blend_modes/`。
 - 对外标识统一 `afufx` / `AFUFX`：shader `afufx.fx_*`、uniform `u_afufx_fx_*`、GL 加法混合函数 `afufx_add`、
   环境变量 `AFUFX_TEST` / `AFUFX_SCENARIO` / `AFUFX_TEST_OUT`；公共 API 带 `afufx_` 前缀
   （`afufx_blend_*`、`afufx_trans_*`、`afufx_config`、`afufx_adjust` 等，内部 `_fx_*` 不变）。

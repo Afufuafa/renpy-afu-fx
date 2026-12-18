@@ -457,7 +457,7 @@ $ afufx_flash("hero", "#ffffff", 0.25)
 
 ## 第三方与许可
 
-- **AFU FX** 本身：MIT（见 [LICENSE](LICENSE)），Copyright (c) 2026 afuafua。
+- **AFU FX** 本身：MIT（见 [LICENSE](LICENSE)），Copyright (c) 2026 Afufuafa。
 - `renpy_blend_modes/`：来自 [CrossCouloir/renpy-blend-modes](https://github.com/CrossCouloir/renpy-blend-modes)
   （MIT；renpy-blend-modes Copyright (c) 2021 Jed Estep；GLSL blend functions Copyright (c) 2015 Jamie Owen /
   glsl-blend），本仓库对其 9 个 `cc_*` shader 做了预乘 alpha 修正（`blended * bgcolor.w`）。
